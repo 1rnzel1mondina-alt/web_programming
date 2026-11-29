@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A responsive sample Campus Notices Board with announcements, upcoming deadlines, and practice forms for DMMMSU-SLUC.">
+  <title>Campus Notices | DMMMSU-SLUC</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="header-brand">
+      <h1>Campus Notices</h1>
+      <p>News and announcements for the DMMMSU-SLUC campus community.</p>
+    </div>
+
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="#notices">Notices</a></li>
+        <li><a href="#categories">Categories</a></li>
+        <li><a href="#deadlines">Deadlines</a></li>
+        <li><a href="#submit">Post a notice</a></li>
+        <li><a href="#subscribe">Subscribe</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="notices" aria-labelledby="notices-heading">
+      <h2 id="notices-heading">Latest notices</h2>
+      <p>These are sample announcements for the class activity.</p>
+
+      <div class="notices">
+        <article class="notice">
+          <h3>Library hours extended</h3>
+          <p class="meta"><time datetime="2026-10-12">12 October 2026</time> &middot; <span class="tag">Academic</span></p>
+          <p>The library stays open until 9 PM during midterm week.</p>
+        </article>
+
+        <article class="notice">
+          <h3>Student organization orientation</h3>
+          <p class="meta"><time datetime="2026-10-15">15 October 2026</time> &middot; <span class="tag">Event</span></p>
+          <p>New students are invited to learn about campus organizations and their activities.</p>
+        </article>
+
+        <article class="notice">
+          <h3>Keep campus pathways clean</h3>
+          <p class="meta"><time datetime="2026-10-18">18 October 2026</time> &middot; <span class="tag">General</span></p>
+          <p>Everyone is encouraged to use the designated waste bins and keep common areas tidy.</p>
+        </article>
+
+        <article class="notice">
+          <h3>Laboratory safety reminder</h3>
+          <p class="meta"><time datetime="2026-11-06">6 November 2026</time> &middot; <span class="tag">Academic</span></p>
+          <p>Students should follow laboratory guidelines and take care of shared equipment.</p>
+        </article>
+
+        <article class="notice">
+          <h3>Research consultation schedule</h3>
+          <p class="meta"><time datetime="2026-11-10">10 November 2026</time> &middot; <span class="tag">Event</span></p>
+          <p>Students preparing proposals may consult their advisers during designated hours.</p>
+        </article>
+
+        <article class="notice">
+          <h3>Campus Wi-Fi maintenance</h3>
+          <p class="meta"><time datetime="2026-11-15">15 November 2026</time> &middot; <span class="tag">General</span></p>
+          <p>Some campus Wi-Fi connections may be briefly unavailable during scheduled maintenance.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="categories" aria-labelledby="categories-heading">
+      <h2 id="categories-heading">Notice categories</h2>
+      <ul class="category-list">
+        <li>Academic</li>
+        <li>Event</li>
+        <li>General</li>
+      </ul>
+    </section>
+
+    <section id="submit" aria-labelledby="submit-heading">
+      <h2 id="submit-heading">Post a notice</h2>
+      <p>This form is for practice only. It does not save or send notices yet.</p>
+
+      <form action="#" method="post">
+        <p>
+          <label for="title">Title</label>
+          <input type="text" id="title" name="title" maxlength="100" required>
+        </p>
+
+        <fieldset>
+          <legend>Notice details</legend>
+          <p>
+            <label for="category">Category</label>
+            <select id="category" name="category" required>
+              <option value="">Choose a category</option>
+              <option value="academic">Academic</option>
+              <option value="event">Event</option>
+              <option value="general">General</option>
+            </select>
+          </p>
+          <p>
+            <label for="date">Date</label>
+            <input type="date" id="date" name="date" required>
+          </p>
+        </fieldset>
+
+        <p>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+        </p>
+
+        <p>
+          <label for="email">Your email</label>
+          <input type="email" id="email" name="email" autocomplete="email" required>
+        </p>
+
+        <p class="checkbox-line">
+          <input type="checkbox" id="confirm" name="confirm" value="yes" required>
+          <label for="confirm">I confirm that the information in this notice is accurate.</label>
+        </p>
+
+        <button type="submit">Post notice</button>
+      </form>
+    </section>
+
+    <section id="subscribe" aria-labelledby="subscribe-heading">
+      <h2 id="subscribe-heading">Subscribe to campus notices</h2>
+      <p>Enter your email address to practise signing up for campus updates.</p>
+      <form action="#" method="post">
+        <p>
+          <label for="subscriber-email">Email address</label>
+          <input type="email" id="subscriber-email" name="subscriber_email"
+                 placeholder="student@example.com" autocomplete="email" required>
+        </p>
+        <p class="checkbox-line">
+          <input type="checkbox" id="subscribe-consent" name="subscribe_consent" value="yes" required>
+          <label for="subscribe-consent">I agree to receive campus notice updates.</label>
+        </p>
+        <button type="submit">Subscribe</button>
+      </form>
+      <p class="small-note">This is a demonstration form and does not send or store information.</p>
+    </section>
+  </main>
+
+  <aside id="deadlines" aria-labelledby="deadlines-heading">
+    <h2 id="deadlines-heading">Upcoming deadlines</h2>
+    <div class="table-scroll" role="region" aria-label="Upcoming deadlines table" tabindex="0">
+      <table>
+        <caption>Sample deadlines for January 2027</caption>
+        <thead>
+          <tr>
+            <th scope="col">Activity</th>
+            <th scope="col">Date</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Enrolment ends</td>
+            <td><time datetime="2027-01-20">20 January 2027</time></td>
+          </tr>
+          <tr>
+            <td>Programming contest registration</td>
+            <td><time datetime="2027-01-25">25 January 2027</time></td>
+          </tr>
+          <tr>
+            <td>Student project proposal submission</td>
+            <td><time datetime="2027-01-30">30 January 2027</time></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </aside>
+
+  <footer>
+    <p>College of Computer Science, DMMMSU-SLUC</p>
+    <p>Responsive Campus Notices Board &middot; Lab 3</p>
+  </footer>
+</body>
+</html>
